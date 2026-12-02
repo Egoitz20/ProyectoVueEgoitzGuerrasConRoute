@@ -1,0 +1,76 @@
+import { createRouter, createWebHistory } from 'vue-router'
+
+import appVue from '../App.vue'
+import aboutComponent from '../konponenteak/aboutComponent.vue'
+import infoComponent from '../konponenteak/infoComponent.vue'
+import ariketakView from '../view/ariketakView.vue'
+import HomeComponent from '@/konponenteak/homeComponent.vue'
+import AriketaC3 from '@/view/ariketa3/ariketaC3.vue'
+import AriketaC4 from '@/view/ariketa4/ariketaC4.vue'
+import AriketaC5 from '@/view/ariketa5/ariketaC5.vue'
+import AriketaC8 from '@/view/ariketa8/ariketaC8.vue'
+import AriketaC10 from '@/view/ariketa10/ariketaC10.vue'
+import AriketaC11 from '@/view/ariketa11/ariketaC11.vue'
+
+const routes = [
+  {
+    path: '/',
+    name: 'home',
+    component: HomeComponent,
+  },
+  {
+    path: '/about',
+    name: 'about',
+    component: aboutComponent,
+  },
+  {
+    path: '/info',
+    name: 'info',
+    component: infoComponent,
+  },
+
+  {
+    path: '/ariketak',
+    component: ariketakView,
+    name: 'ariketak',
+    children: [
+      {
+        path: 'ariketa3',
+        name: 'ariketa3',
+        component: AriketaC3,
+      },
+      {
+        path: 'ariketa4',
+        name: 'ariketa4',
+        component: AriketaC4,
+      },
+      {
+        path: 'ariketa5',
+        name: 'ariketa5',
+        component: AriketaC5,
+      },
+      {
+        path: 'ariketa8',
+        name: 'ariketa8',
+        component: AriketaC8,
+      },
+      {
+        path: 'ariketa10',
+        name: 'ariketa10',
+        component: AriketaC10,
+      },
+      {
+        path: 'ariketa11',
+        name: 'ariketa11',
+        component: AriketaC11,
+      },
+    ],
+  },
+]
+
+const router = createRouter({
+  history: createWebHistory(import.meta.env.BASE_URL),
+  routes,
+})
+
+export default router
