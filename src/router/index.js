@@ -1,6 +1,6 @@
 import { createRouter, createWebHistory } from 'vue-router'
 
-import appVue from '../App.vue'
+// import appVue from '../App.vue'
 import aboutComponent from '../konponenteak/aboutComponent.vue'
 import infoComponent from '../konponenteak/infoComponent.vue'
 import ariketakView from '../view/ariketakView.vue'
@@ -11,6 +11,7 @@ import AriketaC5 from '@/view/ariketa5/ariketaC5.vue'
 import AriketaC8 from '@/view/ariketa8/ariketaC8.vue'
 import AriketaC10 from '@/view/ariketa10/ariketaC10.vue'
 import AriketaC11 from '@/view/ariketa11/ariketaC11.vue'
+import AriketaC12 from '@/view/ariketa12/ariketaC12.vue'
 
 const routes = [
   {
@@ -63,6 +64,11 @@ const routes = [
         path: 'ariketa11',
         name: 'ariketa11',
         component: AriketaC11,
+      },
+      {
+        path: 'ariketa12',
+        name: 'ariketa12',
+        component: AriketaC12,
       },
     ],
   },

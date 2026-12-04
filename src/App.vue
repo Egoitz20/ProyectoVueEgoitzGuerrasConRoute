@@ -78,6 +78,11 @@ import { RouterLink } from 'vue-router'
                     >Ariketa11
                   </RouterLink>
                 </li>
+                <li>
+                  <RouterLink :to="{ name: 'ariketa12' }" class="dropdown-item"
+                    >Ariketa12
+                  </RouterLink>
+                </li>
               </ul>
             </li>
           </ul>
