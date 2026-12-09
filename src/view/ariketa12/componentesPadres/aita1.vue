@@ -14,7 +14,7 @@ function decrementar() {
 </script>
 
 <template>
-  <h2>Aita A (Arikera 12a)</h2>
+  <h2>Aita 1 (Arikera 12a) -> Semea </h2>
 
   <h3>{{ contador }}</h3>
 
