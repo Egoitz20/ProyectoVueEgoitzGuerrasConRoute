@@ -11,7 +11,8 @@ import AriketaC5 from '@/view/ariketa5/ariketaC5.vue'
 import AriketaC8 from '@/view/ariketa8/ariketaC8.vue'
 import AriketaC10 from '@/view/ariketa10/ariketaC10.vue'
 import AriketaC11 from '@/view/ariketa11/ariketaC11.vue'
-import AriketaC12 from '@/view/ariketa12/ariketaC12.vue'
+import Aita1 from '@/view/ariketa12/componentesPadres/aita1.vue'
+import Aita2 from '@/view/ariketa12/componentesPadres/aita2.vue'
 
 const routes = [
   {
@@ -66,9 +67,14 @@ const routes = [
         component: AriketaC11,
       },
       {
-        path: 'ariketa12',
-        name: 'ariketa12',
-        component: AriketaC12,
+        path: 'ariketa12a',
+        name: 'ariketa12a',
+        component: Aita1,
+      },
+      {
+        path: 'ariketa12b',
+        name: 'ariketa12b',
+        component: Aita2,
       },
     ],
   },
