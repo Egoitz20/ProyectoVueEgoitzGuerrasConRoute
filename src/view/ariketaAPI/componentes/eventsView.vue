@@ -33,7 +33,7 @@ onMounted(cargarEventos)
   <p v-else-if="eventos.length === 0">No hay eventos disponibles.</p>
 
   <div v-else>
-    <p>total items: {{ eventos.totalItems }}</p>
+    <p>Total de eventos: {{ eventos.totalItems }}</p>
 
     <table>
       <thead>
