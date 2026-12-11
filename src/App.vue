@@ -82,6 +82,21 @@ import { RouterLink } from 'vue-router'
                     >Ariketa API
                   </RouterLink>
                 </li>
+                <li>
+                  <RouterLink :to="{ name: 'ariketa15' }" class="dropdown-item"
+                    >Ariketa 15
+                  </RouterLink>
+                </li>
+                <li>
+                  <RouterLink :to="{ name: 'ariketa16' }" class="dropdown-item"
+                    >Ariketa 16
+                  </RouterLink>
+                </li>
+                <li>
+                  <RouterLink :to="{ name: 'ariketa17' }" class="dropdown-item"
+                    >Ariketa 17
+                  </RouterLink>
+                </li>
               </ul>
             </li>
           </ul>

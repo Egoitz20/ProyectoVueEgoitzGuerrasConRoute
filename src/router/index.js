@@ -16,6 +16,9 @@ import Aita2 from '@/view/ariketa12/componentesPadres/aita2.vue'
 import ariketaApi from '@/view/ariketaAPI/principal.vue'
 import ariketaApiEvents from '@/view/ariketaAPI/componentes/eventsView.vue'
 import ariketaApiEventInfo from '@/view/ariketaAPI/componentes/eventInfoView.vue'
+import Ariketa15 from '@/view/ariketa15/ariketa15.vue'
+import Ariketa16 from '@/view/ariketa16/ariketa16.vue'
+import Ariketa17 from '@/view/ariketa17/ariketa17.vue'
 
 const routes = [
   {
@@ -95,6 +98,21 @@ const routes = [
             component: ariketaApiEventInfo,
           },
         ],
+      },
+      {
+        path: 'ariketa15',
+        name: 'ariketa15',
+        component: Ariketa15,
+      },
+      {
+        path: 'ariketa16',
+        name: 'ariketa16',
+        component: Ariketa16,
+      },
+      {
+        path: 'ariketa17',
+        name: 'ariketa17',
+        component: Ariketa17,
       },
     ],
   },
