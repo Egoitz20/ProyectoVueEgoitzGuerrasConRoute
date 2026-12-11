@@ -91,7 +91,7 @@ const routes = [
           },
           {
             path: 'eventos/:id',
-            name: 'eventos/:id',
+            name: 'eventosId',
             component: ariketaApiEventInfo,
           },
         ],

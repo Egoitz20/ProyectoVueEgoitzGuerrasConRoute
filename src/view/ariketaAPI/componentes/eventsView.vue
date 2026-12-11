@@ -1,4 +1,5 @@
 <script setup>
+import { RouterLink } from 'vue-router'
 import { ref, onMounted } from 'vue'
 import { getEvents } from '../services/openData'
 
@@ -40,27 +41,39 @@ onMounted(cargarEventos)
         <tr>
           <th>ID</th>
           <th>Nombre</th>
+          <th>Start Date</th>
+          <th>En Date</th>
         </tr>
       </thead>
       <tbody>
         <tr v-for="event in eventos.items" :key="event.id">
           <td>
-            {{ event.id }}
+            <RouterLink :to="{
+              name: 'eventosId',
+              params: {id: event.id}
+            }">{{ event.id }}</RouterLink>
           </td>
           <td>
             {{ event.nameEu }}
+          </td>
+          <td>
+            {{ event.startDate }}
+          </td>
+          <td>
+            {{ event.endDate }}
           </td>
         </tr>
       </tbody>
     </table>
   </div>
+
+  <RouterView />
 </template>
 
 <style scoped>
-
-th, td {
+th,
+td {
   border: 1px solid black;
   text-align: center;
 }
-
 </style>

@@ -8,3 +8,12 @@ export async function getEvents() {
   }
   return respuesta.json()
 }
+
+export async function getEventsInfo(id) {
+  const respuesta = await fetch(URL + '/' + id)
+
+  if (!respuesta.ok) {
+    throw new Error(`Error: ${respuesta.status}`)
+  }
+  return respuesta.json()
+}
