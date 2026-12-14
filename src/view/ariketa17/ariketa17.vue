@@ -1,5 +1,5 @@
 <script setup></script>
 
 <template>
-  17
+  <body></body>
 </template>
