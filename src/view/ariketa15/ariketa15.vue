@@ -21,6 +21,12 @@ async function cargarUsuarios() {
 }
 
 onMounted(cargarUsuarios)
+
+// Ariketa 17b
+
+function eliminarUsuario(usuarioId) {
+  usuarioId.eliminado = true
+}
 </script>
 
 <template>
@@ -31,15 +37,21 @@ onMounted(cargarUsuarios)
         <th>Name</th>
         <th>Email</th>
         <th>City</th>
+        <!-- Ariketa 17b -->
+        <th>Boton</th>
       </tr>
     </thead>
     <tbody>
-      <tr v-for="user in usuarios" :key="user.id">
-        <td>{{ user.id }}</td>
-        <td>{{ user.name }}</td>
-        <td>{{ user.email }}</td>
-        <td>{{ user.address.city }}</td>
-      </tr>
+      <Transition v-for="user in usuarios" :key="user.id">
+        <tr v-if="!user.eliminado">
+          <td>{{ user.id }}</td>
+          <td>{{ user.name }}</td>
+          <td>{{ user.email }}</td>
+          <td>{{ user.address.city }}</td>
+          <!-- Ariketa 17b -->
+          <td><button @click="eliminarUsuario(user)" class="borrado">Borrar</button></td>
+        </tr>
+      </Transition>
     </tbody>
   </table>
 </template>
@@ -48,5 +60,21 @@ onMounted(cargarUsuarios)
 th,
 td {
   border: 1px solid black;
+}
+
+.borrado {
+  padding: 16px;
+  background: lightblue;
+  border-radius: 8px;
+}
+
+.v-enter-active,
+.v-leave-active {
+  transition: opacity 0.4s ease;
+}
+
+.v-enter-from,
+.v-leave-to {
+  opacity: 0;
 }
 </style>
